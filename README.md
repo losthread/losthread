@@ -1,6 +1,6 @@
 ![Cute Illustration](https://c4.wallpaperflare.com/wallpaper/291/819/697/illustration-city-anime-painting-wallpaper-preview.jpg)
 
-**Software Engineer & Security Researcher**
+**Backend | Low level | DevSecOps**
 
 ### Socials:
 - **X (Twitter):** [@losthr3ad](https://x.com/losthr3ad)
