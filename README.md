@@ -1,6 +1,6 @@
-![Cute Illustration](https://c4.wallpaperflare.com/wallpaper/291/819/697/illustration-city-anime-painting-wallpaper-preview.jpg)
+![Cute Illustration](https://w.wallhaven.cc/full/zy/wallhaven-zy1pgg.jpg)
 
-**Backend | Low level | DevSecOps**
+**Backend | Infra | Security**
 
 ### Socials:
 - **X (Twitter):** [@losthr3ad](https://x.com/losthr3ad)
