@@ -12,7 +12,7 @@
 [![Frontier ML Folks](https://github.com/user-attachments/assets/1e3dbbc3-d43c-465b-9475-5432392dac94)](https://larpring.com)
 
 - **Languages:** C, C++, Java, Python, Javascript, TypeScript, Go, Bash, HTML/CSS
-- **Web Tech:** ReactJS, NextJS, TailwindCSS, ShadCN UI, FastAPI
+- **Web Tech:** ReactJS, NodeJS, NextJS, TailwindCSS, ShadCN UI, FastAPI
 - **Databases:** PostgreSQL, MySQL, SQLite, MongoDB, Redis
 - **Security:** Linux, Nmap, Ghidra, Ffuf, Curl, Burp Suite, Bash Scripting, OSINT, Web Security
 - **Cloud, DevOps & Tools:**  Docker, Vercel, Railway, Nginx, Kafka
